@@ -2,10 +2,10 @@
 title: O WhatsApp passou a cobrar pelo atendimento da minha empresa?
 description: Desde 1º/10/2026 a Meta cobra por mensagem de atendimento na API do WhatsApp, com 1.000 grátis por número ao mês. O que muda para o chatbot e como gastar menos.
 answer: Sim, se a empresa atende pela API do WhatsApp Business. Desde 1º de outubro de 2026 a Meta voltou a cobrar por cada mensagem de atendimento ("service") depois das 1.000 grátis por número ao mês. O chatbot da sua empresa continua permitido; o que mudou foi a conta.
-date: 2026-11-28
+date: 2026-11-30
 tags: [whatsapp, chatbot, automação, atendimento, custos]
 service: automacao-e-ia
-draft: true
+draft: false
 ---
 
 A fatura da plataforma de WhatsApp subiu em outubro e ninguém na empresa sabe explicar por quê. Ou você ouviu que a Meta "proibiu IA no WhatsApp" e ficou na dúvida se o robô de atendimento vai parar. As duas coisas têm a mesma origem: a Meta reorganizou os preços da Plataforma WhatsApp Business em 2026.
@@ -19,7 +19,6 @@ Segundo a página de preços da Meta (atualizada em 30 de setembro de 2026):
 - Mensagens de serviço eram gratuitas desde 1º de novembro de 2024; em 1º de outubro de 2026 a Meta "voltou a cobrar, por mensagem".
 - Cada número de telefone comercial tem uma faixa grátis de 1.000 mensagens de serviço entregues por mês. A cobrança começa na mensagem 1.001.
 - O que sobra não acumula: a franquia zera todo mês.
-- Só a reação (o emoji sobre uma mensagem) continua gratuita e não conta na franquia.
 - Governos e organizações sem fins lucrativos elegíveis seguem sem pagar além da franquia até 31 de dezembro de 2027.
 
 A Meta diz que a mensagem de serviço pode ser "produzida por uma solução de IA de terceiros ou por pessoas": a resposta do chatbot e a do atendente custam o mesmo.
@@ -38,7 +37,7 @@ Três regras explicam a fatura:
 2. **Modelos têm categoria e preço próprios:** marketing, utilidade (confirmação de pedido, lembrete) e autenticação (código de verificação). Desde 1º de julho de 2025 a cobrança é por mensagem, não mais por conversa. A mensagem de utilidade enviada dentro da janela aberta, que era grátis, também passou a ser cobrada em 1º de outubro de 2026.
 3. **Anúncio que leva ao WhatsApp abre janela grátis.** Conversa iniciada por anúncio com clique para o WhatsApp abre uma "janela de entrada gratuita" que, desde setembro de 2026, pode durar até 7 dias, sem custo para mensagens de marketing, utilidade, autenticação e serviço.
 
-Os valores variam por país e estão nas tabelas da Meta (para o Brasil, em reais desde julho de 2026). O exemplo da própria página é a mensagem de utilidade para o Brasil, a 0,68 centavo de dólar.
+Os valores variam por país e estão nas tabelas da Meta (a cobrança em reais para o Brasil começou a ser implantada aos poucos em 1º de julho de 2026). O exemplo da própria página é a mensagem de utilidade para o Brasil, a 0,68 centavo de dólar.
 
 A Meta também vende o seu próprio robô, o **Meta Business Agent**, cobrado por tokens (US$ 2 por milhão), e estima o custo de um agente de IA de terceiros em "cerca de 9 centavos por mensagem", contra 4 a 5 do dela. É a Meta avaliando a concorrência, e o agente dela não aceita setores como finanças, governo e saúde: leia como propaganda com números.
 
