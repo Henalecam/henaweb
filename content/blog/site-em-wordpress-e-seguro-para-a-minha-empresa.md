@@ -1,11 +1,11 @@
 ---
 title: Site em WordPress é seguro para a minha empresa?
 description: O WordPress teve 11.334 falhas de segurança em 2025, 91% em plugins e 46% sem correção ao serem divulgadas. O que isso significa para o site da sua empresa.
-answer: Pode ser, desde que alguém cuide dele toda semana. O núcleo do WordPress teve só 6 falhas de baixa gravidade em 2025; o risco está nos plugins (91% das 11.334 falhas do ano) e no site que ninguém atualiza. Menos plugins, atualização automática, backup fora do servidor e um responsável nomeado resolvem a maior parte.
-date: 2026-11-28
+answer: Pode ser, desde que alguém cuide dele toda semana. O núcleo do WordPress teve só 6 falhas de baixa prioridade em 2025; o risco está nos plugins (91% das 11.334 falhas do ano) e no site que ninguém atualiza. Menos plugins, atualização automática, backup fora do servidor e um responsável nomeado resolvem a maior parte.
+date: 2026-11-30
 tags: [wordpress, segurança, plugins, site institucional, manutenção]
 service: sites-e-produtos
-draft: true
+draft: false
 ---
 
 Alguém avisou que "WordPress é inseguro" e agora você olha para o site da empresa com desconfiança. Ou o site foi entregue há dois anos e ninguém mais mexeu nele. **A pergunta certa não é se o WordPress é seguro, é quem cuida do seu.**
@@ -16,13 +16,13 @@ Segundo o relatório *State of WordPress Security in 2026*, da Patchstack, empre
 
 O número mais incômodo do relatório: **46% das falhas não tinham correção quando foram divulgadas**. Quase metade das vezes, o dono do site sabe do problema antes de existir uma versão corrigida.
 
-Por que tanta atenção a um sistema só? Porque ele é o alvo mais comum: segundo a W3Techs, em 27 de novembro de 2026 o WordPress estava em **38,3% de todos os sites** do mundo. Quem ataca em massa escreve para o que existe em massa.
+Por que tanta atenção a um sistema só? Porque ele é o alvo mais comum: segundo a W3Techs, em 30 de novembro de 2026 o WordPress estava em **38,3% de todos os sites** do mundo. Quem ataca em massa escreve para o que existe em massa.
 
 ## Por que o perigo está nos plugins?
 
 Um **plugin** é um programa de terceiros instalado dentro do WordPress para ganhar uma função: formulário, slider, SEO, botão do WhatsApp. É código de outra pessoa rodando no seu servidor, com os mesmos poderes do site. E o dono desse código pode mudar sem você saber.
 
-Foi o que aconteceu em 2026. Segundo a Anchor Hosting, empresa americana de hospedagem que investigou o caso, a EssentialPlugin, desenvolvedora que mantinha mais de 30 plugins no repositório oficial, foi vendida pela plataforma Flippa a um comprador identificado só como "Kris", por um valor "de seis dígitos". Em 8 de agosto de 2025 uma versão nova trouxe um código escondido, que ficou **oito meses adormecido** e foi ativado em 5 e 6 de abril de 2026: ele reescrevia um arquivo central do site e passava a injetar spam e redirecionamentos que só apareciam para o robô do Google. O dono do site abria a página e via tudo normal. A Patchstack listou mais de 20 plugins afetados, com faixas de instalação entre mil e mais de 30 mil sites cada, e resumiu a lição: "site administrators should treat such transitions with caution".
+Foi o que aconteceu em 2026. Segundo a Anchor Hosting, empresa americana de hospedagem que investigou o caso, a EssentialPlugin, desenvolvedora que mantinha mais de 30 plugins no repositório oficial, foi vendida pela plataforma Flippa a um comprador identificado só como "Kris", por um valor "de seis dígitos". Em 8 de agosto de 2025 uma versão nova trouxe um código escondido, que ficou **oito meses adormecido** e foi ativado em 5 e 6 de abril de 2026: ele injetava um bloco de código no arquivo de configuração do site e passava a servir spam e redirecionamentos que só apareciam para o robô do Google. O dono do site abria a página e via tudo normal. A Patchstack listou mais de 20 plugins afetados, com faixas de instalação entre mil e mais de 30 mil sites cada, e resumiu a lição: "site administrators should treat such transitions with caution".
 
 O WordPress.org fechou os plugins em 7 de abril e forçou uma atualização automática no dia seguinte. Mas, segundo a Anchor Hosting, a atualização desativou a brecha sem limpar o que já tinha sido injetado: quem não conferiu os arquivos continuou servindo spam.
 
@@ -46,10 +46,10 @@ Seis cuidados cobrem a maior parte do risco, e nenhum exige programador:
 
 1. **Menos plugins.** Desinstale (não só desative) o que não usa e prefira plugins com atualização recente e dono conhecido. Se o site tem 25 plugins, a pergunta é o que cada um faz pelo cliente.
 2. **Atualização automática ligada** para núcleo, plugins e temas, numa hospedagem que aplica correções sozinha. Com mediana de 5 horas até a exploração, atualizar "no fim do mês" não protege.
-3. **Backup diário fora do servidor.** Foi comparando backups de dias diferentes que a Anchor Hosting viu o arquivo central do site quase triplicar de tamanho e descobriu a invasão. Backup no mesmo servidor some junto com o site.
+3. **Backup diário fora do servidor.** Foi comparando backups de dias diferentes que a Anchor Hosting viu o arquivo de configuração do site quase triplicar de tamanho e achou o dia exato da invasão. Backup no mesmo servidor some junto com o site.
 4. **Acessos com dono.** Um usuário por pessoa, autenticação em dois fatores, nada de login "admin", e remoção de quem saiu da empresa ou da agência.
 5. **Um responsável nomeado** no contrato de quem fez o site ou de quem hospeda: quem atualiza, com que frequência, e quem é chamado quando o Google avisa. Sem nome, ninguém faz.
-6. **Monitoramento**: alerta de alteração de arquivos e o Google Search Console configurado para avisar sobre problemas de segurança. É o jeito de ver o que o visitante não vê.
+6. **Monitoramento**: alerta de alteração de arquivos e o Google Search Console configurado para avisar sobre problemas de segurança.
 
 ## WordPress ou site sem painel: qual faz sentido para a minha empresa?
 
@@ -84,7 +84,7 @@ Se o site roda WordPress, sim, de alguém: a hospedagem gerenciada, a agência o
 ### Fontes
 
 - [State of WordPress Security in 2026](https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/), Patchstack (atualizado em 25/02/2026)
-- [Usage statistics and market share of WordPress](https://w3techs.com/technologies/details/cm-wordpress), W3Techs (27/11/2026)
+- [Usage statistics and market share of WordPress](https://w3techs.com/technologies/details/cm-wordpress), W3Techs (30/11/2026)
 - [Someone bought 30 WordPress plugins and planted a backdoor in all of them](https://anchor.host/someone-bought-30-wordpress-plugins-and-planted-a-backdoor-in-all-of-them/), Anchor Hosting (09/04/2026)
 - [Critical supply chain compromise on 20+ plugins by EssentialPlugin](https://www.patchstack.com/articles/critical-supply-chain-compromise-on-20-plugins-by-essentialplugin/), Patchstack (15/04/2026)
 - [wp2shell WordPress vulnerabilities exploited in the wild](https://www.securityweek.com/wp2shell-wordpress-vulnerabilities-exploited-in-the-wild/amp/), SecurityWeek (julho de 2026)
