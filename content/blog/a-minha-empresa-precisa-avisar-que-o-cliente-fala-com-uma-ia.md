@@ -12,7 +12,7 @@ O chatbot da empresa responde pelo WhatsApp com nome de gente, foto de gente e "
 
 ## O que a lei brasileira exige hoje?
 
-Nenhuma lei federal em vigor manda a empresa privada escrever "você está falando com uma IA". O que existe são três regras gerais que já alcançam o **atendimento automatizado**:
+Nenhuma lei federal em vigor manda a empresa privada escrever "você está falando com uma IA". Existem três regras gerais que já alcançam o **atendimento automatizado**:
 
 - O Código de Defesa do Consumidor garante, no art. 6º, III, "a informação adequada e clara sobre os diferentes produtos e serviços", e o art. 37, § 3º, chama de enganosa por omissão a publicidade que "deixar de informar sobre dado essencial do produto ou serviço".
 - A LGPD, no art. 20, dá ao titular o direito de pedir revisão de "decisões tomadas unicamente com base em tratamento automatizado" e obriga a empresa a dar "informações claras e adequadas a respeito dos critérios" da decisão.
@@ -50,7 +50,7 @@ A regra prática é **avisar na primeira mensagem, oferecer o humano e nunca fin
 4. **Limite claro do que a IA decide.** Ela informa e agenda; não nega crédito, não aplica multa, não cancela contrato sozinha. Isso fica com uma pessoa, por causa do art. 20 da LGPD e porque [a empresa responde pelo que o chatbot diz](/blog/a-empresa-responde-pelo-que-o-chatbot-de-ia-diz).
 5. **Registro de cada conversa.** Quem respondeu (robô ou pessoa) e quando: é o que prova, numa reclamação, que o cliente foi avisado.
 
-O [Scheduly](/casos/scheduly), nosso agendamento em linguagem natural, mostra onde está o valor: o cliente escreve como fala, a IA entende, sugere horários e confirma; o ganho é resolver, não parecer humano. Nos projetos de [automação e IA](/servicos/automacao-e-ia), a IA responde o frequente e passa o resto para uma pessoa, com contexto, e o aviso faz parte do roteiro.
+O [Scheduly](/casos/scheduly), nosso agendamento em linguagem natural, mostra onde está o valor: o cliente escreve como fala, a IA entende, sugere horários e confirma; o ganho é resolver, não parecer humano. Nos projetos de [automação e IA](/servicos/automacao-e-ia), a IA responde o frequente, passa o resto para uma pessoa e o aviso faz parte do roteiro.
 
 ## O que a empresa arrisca se esconder o robô?
 
