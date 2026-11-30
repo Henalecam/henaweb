@@ -2,10 +2,10 @@
 title: Os dados da prefeitura podem ficar na nuvem fora do Brasil?
 description: A LGPD não proíbe, mas só permite com cláusulas-padrão da ANPD. Em 2026 o governo federal decidiu trazer os dados sigilosos de volta. O que exigir no contrato.
 answer: Podem, com condições. A LGPD só permite transferência internacional com uma garantia do art. 33, na prática as cláusulas-padrão da ANPD (Resolução 19/2024). Dados com sigilo legal (fiscal, saúde, processos) merecem ficar sob jurisdição brasileira, como o governo federal decidiu em 2026. Quem decide é o contrato.
-date: 2026-11-28
+date: 2026-11-30
 tags: [nuvem, LGPD, soberania de dados, prefeitura, CLOUD Act]
 service: sistemas-publicos
-draft: true
+draft: false
 ---
 
 A empresa que vai fazer o sistema propõe hospedar tudo "na nuvem" de um provedor americano. O procurador pergunta se pode, a TI diz que todo mundo faz, e ninguém sabe apontar a regra. **Pode, mas não de qualquer jeito: a LGPD trata guardar dados pessoais num provedor fora do país como transferência internacional, e isso exige garantia escrita.** E, em 2026, o próprio governo federal decidiu que dados sigilosos não ficam mais sob jurisdição estrangeira.
@@ -14,7 +14,7 @@ A empresa que vai fazer o sistema propõe hospedar tudo "na nuvem" de um provedo
 
 Não proíbe, mas condiciona. A **LGPD** (Lei 13.709/2018) se aplica a qualquer tratamento "independentemente do meio, do país de sua sede ou do país onde estejam localizados os dados" (art. 3º), desde que a operação aconteça no Brasil ou os dados tenham sido coletados aqui. Ou seja: mudar o servidor de país não tira a prefeitura da lei.
 
-O art. 33 diz que a transferência internacional "somente é permitida" em hipóteses listadas. As que servem a uma prefeitura são três: países que a ANPD reconheça como adequados (até agora, só a União Europeia, pela Resolução 32/2026), as **cláusulas-padrão contratuais** definidas pela ANPD, ou a execução de política pública, com publicidade na forma do art. 23. A Resolução CD/ANPD 19/2024 trouxe o texto dessas cláusulas (Anexo II), que, segundo a ANPD, devem ser usadas sem modificação, e deu 12 meses para adequar os contratos: o prazo venceu em agosto de 2025.
+O art. 33 diz que a transferência internacional "somente é permitida" em hipóteses listadas. As que servem a uma prefeitura são três: países que a ANPD reconheça como adequados (até agora, só a União Europeia, pela Resolução 32/2026), as **cláusulas-padrão contratuais** definidas pela ANPD, ou a execução de política pública, com publicidade na forma do art. 23. A Resolução CD/ANPD 19/2024 trouxe o texto dessas cláusulas (Anexo II), cuja validade "pressupõe a adoção integral e sem alteração" do texto (art. 16), e deu 12 meses para adequar os contratos: o prazo venceu em agosto de 2025.
 
 E hospedar é transferir? A resolução define transferência como quando um agente "transmite, compartilha ou disponibiliza acesso a dados pessoais a outro agente de tratamento" e importador como o agente "localizado em país estrangeiro". O provedor de nuvem é um operador, que trata os dados "segundo as instruções fornecidas pelo controlador" (art. 39). A leitura mais segura, portanto: servidor fora do país é transferência internacional, e precisa das cláusulas no contrato.
 
@@ -30,7 +30,7 @@ Separar por grau de sigilo. A **Nuvem de Governo**, segundo o portal Governo Dig
 
 O resto não sai da nuvem comercial. O Serpro informou em agosto de 2026 que "dados públicos continuam sendo processados nas nuvens dos grandes provedores, dentro de um guarda-chuva contratual gerenciado pelo Serpro", enquanto os classificados "migram para a nuvem soberana, ambiente com controle jurisdicional brasileiro", com meta de concluir até 2027. A ministra disse à Tele.Síntese que "não vai rescindir nenhum contrato imediatamente" e que Serpro e Dataprev já investiram cerca de R$ 1,8 bilhão; a migração do CadSUS e da RNDS, com mais de 5 bilhões de registros de saúde, começou em agosto de 2026, segundo o Sindpd.
 
-A portaria não obriga a prefeitura. Mas o critério é o mais útil que existe: **classificar antes de contratar**.
+A portaria não obriga a prefeitura. Mas o critério serve a qualquer uma: **classificar antes de contratar**.
 
 ## Que dados da prefeitura precisam de mais cuidado?
 
@@ -60,7 +60,7 @@ Pela definição da Resolução 19/2024, transferência internacional é a que v
 
 ### A prefeitura precisa pedir autorização à ANPD para usar nuvem estrangeira?
 
-Não como regra. A autorização específica é uma das hipóteses do art. 33, mas a via comum é adotar as cláusulas-padrão da ANPD sem alteração; cláusulas específicas só valem se aprovadas antes pela ANPD, e até agora nenhuma foi.
+Não como regra. A autorização específica é uma das hipóteses do art. 33, mas a via comum é adotar as cláusulas-padrão da ANPD sem alteração; cláusulas específicas só valem se aprovadas antes pela ANPD, e só em circunstâncias excepcionais (art. 21, § 1º).
 
 ### O e-mail dos servidores pode ficar no Google Workspace ou no Microsoft 365?
 
@@ -75,7 +75,7 @@ Não. A Portaria SGD/MGI 5.950/2023 obriga só os órgãos federais do SISP a ma
 ### Fontes
 
 - [Lei nº 13.709, de 14 de agosto de 2018 (LGPD)](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) (Câmara): arts. 3º, 23, 33, 35, 39 e 46.
-- [Resolução CD/ANPD nº 19, de 23 de agosto de 2024](https://arq.migalhas.com.br/arquivos/2026/2/DC8DD5485D6EBE_RESOLUCAOCD_ANPDN%C2%BA19,DE23DEAGO.pdf) (PDF, cópia do DOU): art. 2º; Regulamento arts. 3º, 5º, 6º e 17; Anexo II.
+- [Resolução CD/ANPD nº 19, de 23 de agosto de 2024](https://arq.migalhas.com.br/arquivos/2026/2/DC8DD5485D6EBE_RESOLUCAOCD_ANPDN%C2%BA19,DE23DEAGO.pdf) (PDF, cópia do DOU): art. 2º; Regulamento arts. 3º, 16, 17 e 21; Anexo II.
 - [Transferência Internacional de Dados](https://www.gov.br/anpd/pt-br/assuntos/assuntos-internacionais/transferencia-internacional-de-dados/international-affairs), ANPD: cláusulas-padrão, 12 meses, União Europeia (Resolução 32/2026).
 - [ANPD exige salvaguardas para transferência internacional de dados](https://convergenciadigital.com.br/governo/anpd-exige-salvaguardas-para-transferencia-internacional-de-dados), Convergência Digital, 23/08/2024.
 - [CLOUD Act Resources](https://www.justice.gov/criminal/cloud-act-resources), Departamento de Justiça dos EUA: texto integral (18 U.S.C. § 2713).
