@@ -16,9 +16,9 @@ Porque o invasor que quer ganhar dinheiro com o seu site precisa que ele continu
 
 Foi assim no caso que contamos em [site em WordPress é seguro?](/blog/site-em-wordpress-e-seguro-para-a-minha-empresa): plugins vendidos a um comprador anônimo passaram a servir spam só para o robô do Google.
 
-E foi assim em 2026 com o governo brasileiro. Em 2 de setembro de 2026 a Check Point Research publicou o relatório sobre o grupo que batizou de *Gambling Goblin*, de língua chinesa e monitorado desde meados de 2025: ele instalava módulos maliciosos no servidor web (Apache) de órgãos públicos, disfarçados de módulos legítimos, e fazia com que **só alguns caminhos do site**, como `/jogos` e `/nova`, entregassem conteúdo do invasor, enquanto o resto do site respondia normalmente. Nesses caminhos, dezenas de domínios reais, a maioria `.gov.br`, exibiam páginas falsas imitando a Google Play, a Microsoft Store e a Amazon, com avaliações inventadas, para empurrar apostas. Segundo o relatório, foram atingidos um ministério, uma agência federal, uma assembleia legislativa, tribunais de contas, uma estatal e prefeituras em vários estados, além de sites `.com.br` de jornais, clínicas e associações empresariais.
+E foi assim em 2026 com o governo brasileiro. Em 2 de setembro de 2026 a Check Point Research publicou o relatório sobre o grupo que batizou de *Gambling Goblin*, de língua chinesa e monitorado desde meados de 2025: ele instalava módulos maliciosos no servidor web (Apache) de órgãos públicos, disfarçados de módulos legítimos, e fazia com que **só alguns caminhos do site**, como `/jogos` e `/nova`, entregassem páginas do invasor, "sem o conhecimento dos donos", nas palavras do relatório. Nesses caminhos, dezenas de domínios reais, a maioria `.gov.br`, exibiam páginas falsas imitando a Google Play, a Microsoft Store e a Amazon, com avaliações inventadas. O objetivo provável, diz o relatório, é "manipulação de SEO em escala"; as apostas são a monetização. Segundo o relatório, foram atingidos um ministério, uma agência federal, uma assembleia legislativa, tribunais de contas, uma estatal e prefeituras em vários estados, além de sites `.com.br` de jornais, clínicas e associações empresariais.
 
-Não era novidade: em novembro de 2024 o Canaltech já tinha contado mais de 200 URLs redirecionando para sites de apostas, a maioria em domínio `gov.br`, e o Google respondendo que trata o caso como "spam hackeado".
+Não era novidade: em novembro de 2024 o Canaltech já tinha contado mais de 200 URLs redirecionando para sites de apostas, a maioria em domínio `gov.br`, e o Google lembrando que combate o "spam hackeado que pode aparecer quando há vulnerabilidades na segurança de um site".
 
 ## O que os invasores fazem com o site de uma empresa?
 
@@ -42,7 +42,7 @@ O que não é sinal: abrir o site e ver tudo normal. O Google diz que o cloaking
 
 Cinco conferências que qualquer pessoa faz, sem programador:
 
-1. **Busque `site:seudominio.com.br` no Google.** É a recomendação do Google: "Caso apareçam páginas desconhecidas ou tópicos que não foram escritos por você, talvez seu site tenha sido invadido." Role até o fim: o spam costuma aparecer nas páginas mais fundas.
+1. **Busque `site:seudominio.com.br` no Google.** É a recomendação do Google: "Caso apareçam páginas desconhecidas ou tópicos que não foram escritos por você, talvez seu site tenha sido invadido."
 2. **Abra o Search Console e o relatório "Problemas de segurança".** Segundo o Google, ele "mostra as páginas do site que foram invadidas e identificadas pelo Google". Se ninguém da empresa tem acesso a ele, esse é o primeiro problema a resolver.
 3. **Clique no seu site a partir do Google**, de preferência no celular e fora da rede do escritório. É assim que o cliente chega, e é nesse caminho que o redirecionamento atua.
 4. **Confira a lista de usuários do painel.** Um administrador que ninguém reconhece é motivo para trocar todas as senhas hoje.
@@ -64,7 +64,7 @@ Quem não controla [o domínio](/blog/o-dominio-do-meu-site-e-meu-como-conferir-
 
 Três coisas valem mais que antivírus: **menos superfície**, **alguém olhando** e **backup fora do servidor**.
 
-Menos superfície é arquitetura com menos coisa para invadir. Nos [sites e produtos](/servicos/sites-e-produtos) que fazemos, o site é gerado antes de alguém acessar e entregue como páginas prontas, sem painel de login, banco de dados ou plugins expostos no servidor público; é a mesma arquitetura que faz [o site aguentar um pico de acessos](/blog/meu-site-aguenta-um-pico-de-acessos-como-saber-antes-que-caia). O site do [Contacerta](/casos/contacerta) e a landing do [Camargo Legal](/casos/camargo-legal) seguem esse modelo: o que é interativo (quiz, calculadora) não depende de um painel de administração aberto na internet. Não é imunidade: é uma lista mais curta do que pode dar errado.
+Menos superfície é arquitetura com menos coisa para invadir. Nos [sites e produtos](/servicos/sites-e-produtos) que fazemos, o site é gerado antes de alguém acessar e entregue como páginas prontas, sem painel de login, banco de dados ou plugins expostos no servidor público; é a mesma arquitetura que faz [o site aguentar um pico de acessos](/blog/meu-site-aguenta-um-pico-de-acessos-como-saber-antes-que-caia). O site do [Contacerta](/casos/contacerta) e a landing do [Camargo Legal](/casos/camargo-legal) seguem esse modelo: o que é interativo (quiz, calculadora) não depende de um painel de administração aberto na internet.
 
 Alguém olhando é o Search Console com alerta por e-mail para uma pessoa nomeada, a busca `site:` uma vez por mês e um responsável no contrato de quem fez ou hospeda o site. Sem nome, ninguém olha.
 
