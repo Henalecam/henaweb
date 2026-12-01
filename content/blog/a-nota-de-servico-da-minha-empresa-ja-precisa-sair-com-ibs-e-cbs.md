@@ -23,7 +23,7 @@ O critério é o tipo de serviço, pela lista da Lei Complementar 116/2003, e o 
 - **Serviços comuns do ISS, empresa fora do Simples: desde 1º de outubro de 2026.** Consultoria, contabilidade, advocacia, clínica: tudo da lista do ISS que não cai nos grupos abaixo. Se a nota ainda sai sem os campos, você já está atrasado.
 - **Locação, condomínio, bens imateriais e "demais serviços": 1º de janeiro de 2027.**
 - **Software, dados, hospedagem, streaming, plataformas digitais e transporte coletivo: 1º de março de 2027.** São os subitens 1.03 ("processamento, armazenamento ou hospedagem de dados", páginas, aplicativos e sistemas), 1.05 ("licenciamento ou cessão de direito de uso de programas de computação") e 1.09 (conteúdo de áudio, vídeo, imagem e texto pela internet) da lista do ISS, o 16.01 (transporte coletivo municipal) e as plataformas digitais do art. 22 da Lei Complementar 214/2025.
-- **Simples Nacional: 1º de janeiro de 2027** para os dois primeiros grupos e **1º de março de 2027** para o de software e plataformas. O Perguntas Frequentes do portal da NFS-e resume: "para ME, EPP e MEI, o preenchimento de IBS/CBS só é obrigatório a partir de 1º de janeiro de 2027".
+- **Simples Nacional: 1º de janeiro de 2027** para os dois primeiros grupos e **1º de março de 2027** para o grupo de software, plataformas e transporte. O Perguntas Frequentes do portal da NFS-e resume: "para ME, EPP e MEI, o preenchimento de IBS/CBS só é obrigatório a partir de 1º de janeiro de 2027".
 
 Quem vende licença de software e consultoria tem duas datas na mesma nota: o sistema precisa saber a diferença por item.
 
@@ -33,17 +33,17 @@ Em 2026, não. O Comitê Gestor da NFS-e informou em 7 de agosto que, até 31 de
 
 Ou seja, **nota autorizada não é nota correta**: o sistema aceita o documento incompleto, mas o registro fica. É a mesma lógica da NF-e, que explicamos em [meu sistema está pronto para a reforma tributária de 2027?](/blog/meu-sistema-esta-pronto-para-a-reforma-tributaria-de-2027): a autorização não retira a obrigação.
 
-Para 2027 não há regra publicada sobre quando a validação passa a rejeitar. O Perguntas Frequentes de 18 de novembro de 2026 diz que as atualizações do leiaute com IBS e CBS "entrarão no ambiente de Produção nas próximas semanas". Quem espera a rejeição para se mexer vai descobrir a data pelo pior caminho.
+Para 2027 não há regra publicada sobre quando a validação passa a rejeitar. O Perguntas Frequentes de 18 de novembro de 2026 diz que as atualizações do leiaute com IBS e CBS "entrarão no ambiente de Produção nas próximas semanas".
 
 ## O Emissor Nacional virou obrigatório para o Simples?
 
-Sim, e é um calendário separado. Desde 1º de novembro de 2026, as micro e pequenas empresas do Simples "devem emitir a NFS-e exclusivamente pelo Emissor Nacional (Web ou API)", segundo as diretrizes publicadas pelo comitê em 29 de outubro. A obrigação era para 1º de setembro e foi adiada pela Resolução CGSN nº 191, de 4 de agosto de 2026. Vale "independentemente de o município possuir emissor próprio e de o contribuinte constar ou não no cadastro municipal".
+Sim, e é um calendário separado. Desde 1º de novembro de 2026, as micro e pequenas empresas do Simples "devem emitir a NFS-e exclusivamente pelo Emissor Nacional (Web ou API)", segundo as diretrizes publicadas pelo comitê em 29 de outubro. A obrigação era para 1º de setembro e foi adiada pela Resolução CGSN nº 191, de 4 de agosto de 2026, segundo a Receita Federal. Vale "independentemente de o município possuir emissor próprio e de o contribuinte constar ou não no cadastro municipal".
 
-O **Emissor Nacional** é o sistema do governo federal para emitir nota de serviço, no lugar dos emissores de cada prefeitura. O que decide é a data de competência: nota do Simples com competência a partir de 1º de novembro enviada pelo sistema municipal "será rejeitada automaticamente por uma regra de layout".
+O **Emissor Nacional** é o sistema do governo federal para emitir nota de serviço, no lugar dos emissores de cada prefeitura. O que decide é a data de competência: nota do Simples com competência a partir de 1º de novembro enviada pelo sistema municipal é recusada: o arquivo "será rejeitado automaticamente por uma regra de layout".
 
-A adesão das prefeituras foi rápida: em 5 de janeiro de 2026, a Convergência Digital noticiava, com dados da Receita, 106 dos 5.571 municípios sem aderir; hoje a página de monitoramento do portal diz que a plataforma "conta com a adesão de todos os 5.571 entes federados".
+Em 5 de janeiro de 2026, a Convergência Digital noticiava, com dados da Receita, 106 dos 5.571 municípios sem aderir; hoje o portal diz que a plataforma "conta com a adesão de todos os 5.571 entes federados".
 
-São duas obrigações: emitir pelo Emissor Nacional vale desde novembro de 2026; preencher IBS e CBS, para o Simples, "só se torna obrigatório em 2027".
+São duas obrigações: emitir pelo Emissor Nacional vale desde novembro de 2026; preencher IBS e CBS, para o Simples, "só se torna obrigatório em 2027", diz o Perguntas Frequentes.
 
 ## O que o sistema da empresa precisa fazer?
 
@@ -51,11 +51,11 @@ Se a empresa emite à mão pelo portal, a adaptação é do governo. Se a nota n
 
 - **Certificado digital ICP-Brasil**, A1 ou A3, do emitente. Se a software house transmite com certificado próprio, precisa de procuração eletrônica na Receita; sem ela, "a nota é rejeitada com o erro E0718".
 - **Série por canal.** Notas por API usam as séries 00001 a 49999; série errada é rejeitada.
-- **Lotes de até 50 notas** por envio; o DANFSe (a nota em PDF) é gerado por API desde 3 de agosto de 2026.
+- **Lotes de até 50 notas** por envio. Desde 3 de agosto de 2026 a API do governo não gera mais o PDF da nota (DANFSe): cabe ao seu sistema montá-lo.
 - **Classificação por item.** Cada serviço leva um código de situação tributária (CST) e um de classificação (cClassTrib). A decisão é do contador; aplicar a tabela é do sistema.
 - **Produção Restrita**, o ambiente de testes, antes de emitir de verdade.
 
-E pesa no bolso: pelo Perguntas Frequentes, falha do sistema não abona a multa por atraso, de 0,33% ao dia até 20%, nem os juros. Se o sistema parar em 2 de janeiro, a conta é sua.
+E pesa no bolso: pelo Perguntas Frequentes, falha do sistema não abona a multa de mora de tributo federal recolhido com atraso, de 0,33% ao dia até 20%, nem os juros.
 
 Num ERP desenhado em volta da operação, como o [ERP contábil da Diconta](/casos/diconta), que reúne notas fiscais e vários CNPJs num painel, o calendário por tipo de serviço e por regime cabe no módulo fiscal. Num sistema pronto, você espera a versão do fornecedor. Se ele sumiu, leia [o código do sistema é meu?](/blog/o-codigo-do-sistema-que-a-minha-empresa-pagou-e-meu) antes de janeiro.
 
@@ -97,7 +97,7 @@ Em 1º de março de 2027. O Ato Conjunto RFB/CGIBS nº 7/2026 adiou para essa da
 - [CGNFS-e orienta sobre os prazos para destaque de IBS/CBS](https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-orienta-sobre-os-prazos-para%20destaque-de-ibs-cbs-nas-notas-fiscais-de-servico), 07/08/2026.
 - [Perguntas frequentes NFS-e, versão 1.4](https://www.gov.br/nfse/pt-br/perguntas-frequentes/perguntas-frequentes-nfs-e-v1-4-20261118.pdf), 18/11/2026 (PDF).
 - [Diretrizes sobre a obrigatoriedade do Emissor Nacional para o Simples](https://www.gov.br/nfse/pt-br/noticias/nfs-e-informa-diretrizes-sobre-a-obrigatoriedade-da-emissao-da-nfs-e-nacional-para-optantes-do-simples-nacional), 29/10/2026.
-- [CGSN prorroga a obrigatoriedade do Emissor Nacional](https://www.gov.br/nfse/pt-br/noticias/comite-gestor-do-simples-nacional-prorroga-a-obrigatoriedade-de-emissao-de-notas-fiscais-de-servico-pelo-emissor-nacional-da-nfs-e), 11/08/2026.
+- [NFS-e Nacional será obrigatória para ME e EPP a partir de 1º de novembro](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/simples-nacional-nfs-e-nacional-sera-obrigatoria-para-me-e-epp-a-partir-de-1o-de-novembro-de-2026), Receita Federal, 14/08/2026.
 - [Monitoramento das adesões à NFS-e](https://www.gov.br/nfse/pt-br/municipios/monitoramento-adesoes), gov.br/nfse.
 - [Receita: uso nacional da NFS-e é o mais atrasado](https://convergenciadigital.com.br/governo/receita-uso-nacional-da-nfs-e-e-o-mais-atrasado-106-municipios-nao-aderiram/), Convergência Digital, 05/01/2026.
 - [Lei Complementar 116/2003, lista de serviços](https://www2.camara.leg.br/legin/fed/leicom/2003/leicomplementar-116-31-julho-2003-492028-normaatualizada-pl.html), Câmara dos Deputados.
