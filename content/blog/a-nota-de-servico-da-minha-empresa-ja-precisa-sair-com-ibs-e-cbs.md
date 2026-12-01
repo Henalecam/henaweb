@@ -5,10 +5,10 @@ answer: Depende do que a empresa vende. Serviços comuns do ISS, no regime norma
 date: 2026-12-01
 tags: [NFS-e, reforma tributária, IBS, CBS, Simples Nacional, nota fiscal]
 service: sistemas-sob-medida
-draft: true
+draft: false
 ---
 
-Hoje, 1º de dezembro de 2026, era a data em que a segunda leva de empresas de serviços passaria a emitir nota com IBS e CBS. Em 11 de novembro, a menos de três semanas do prazo, Receita Federal e Comitê Gestor do IBS adiaram. Se o contador diz uma coisa e o fornecedor do sistema diz outra, este é o mapa.
+O dia 1º de dezembro de 2026 era a data em que a segunda leva de empresas de serviços passaria a emitir nota com IBS e CBS. Em 11 de novembro, a menos de três semanas do prazo, Receita Federal e Comitê Gestor do IBS adiaram. Se o contador diz uma coisa e o fornecedor do sistema diz outra, este é o mapa.
 
 ## O que mudou no calendário da NFS-e em novembro de 2026?
 
